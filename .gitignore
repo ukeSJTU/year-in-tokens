@@ -1,0 +1,42 @@
+# Dependencies and build artifacts
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.tgz
+
+# Local agent skills and settings
+/.agents/
+/.claude/
+/.skills/
+/skills-lock.json
+
+# Local environment
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Usage logs, personal cards and local previews
+/data/
+/reports/
+/outputs/
+/work/
+/year-in-tokens-*.png
+*.jsonl
+*.jsonl.zst
+*.jsonl.zstd
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+
+# Python tooling for font subsets
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+*.egg-info/

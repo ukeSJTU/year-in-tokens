@@ -1,0 +1,63 @@
+{
+  "name": "year-in-tokens",
+  "version": "0.1.0",
+  "description": "Your year with AI, told in pixels. Local AI coding stats in one shareable PNG.",
+  "homepage": "https://github.com/ukeSJTU/year-in-tokens#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ukeSJTU/year-in-tokens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ukeSJTU/year-in-tokens/issues"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "codex",
+    "claude-code",
+    "ccusage",
+    "pixel-art",
+    "token-usage",
+    "year-in-review"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "year-in-tokens": "dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "format": "oxfmt --write",
+    "format:check": "oxfmt --check",
+    "lint": "oxlint --deny-warnings",
+    "lint:fix": "oxlint --fix --deny-warnings",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build",
+    "previews": "pnpm build && node scripts/previews.mjs",
+    "test:package": "node scripts/test-package.mjs"
+  },
+  "dependencies": {
+    "@clack/prompts": "1.9.1",
+    "@resvg/resvg-js": "2.6.2",
+    "ccusage": "20.1.7",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
