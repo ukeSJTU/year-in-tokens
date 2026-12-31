@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/year-in-tokens"><img alt="npm 版本" src="https://img.shields.io/npm/v/year-in-tokens"></a>
+  <a href="https://github.com/ukeSJTU/year-in-tokens/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/ukeSJTU/year-in-tokens"></a>
   <a href="https://github.com/ukeSJTU/year-in-tokens/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ukeSJTU/year-in-tokens/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="https://github.com/ukeSJTU/year-in-tokens/blob/main/LICENSE"><img alt="MIT 许可证" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
@@ -14,32 +14,37 @@
 <p align="center"><a href="https://github.com/ukeSJTU/year-in-tokens">English</a> · 简体中文</p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/fox-zh.png"><img width="47%" alt="午夜的小狐狸，连续活跃 12 天，展示 Codex、Claude Code 和 Pi 的用量占比" src="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/fox-zh.png"></a>
-  <a href="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/cat-zh.png"><img width="47%" alt="白天的小猫，十月全勤，展示各模型的用量占比" src="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/cat-zh.png"></a>
+  <a href="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/fox-zh.png"><img width="47%" alt="午夜的小狐狸，活跃 266 天，Codex、Claude Code 和 Pi 合计约 31 亿个 token" src="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/fox-zh.png"></a>
+  <a href="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/cat-zh.png"><img width="47%" alt="白天的小猫，活跃 101 天，三个模型合计约 2.8 亿个 token" src="https://raw.githubusercontent.com/ukeSJTU/year-in-tokens/main/docs/previews/cat-zh.png"></a>
   <br><sub>示例使用虚构数据 · 点击卡片查看原图</sub>
 </p>
 
 ## 快速开始
 
-在平时用 AI 写代码的电脑上运行下面的命令。需要 Node.js 22.13.0 或更高版本。
+把下面这段话发给能在你电脑上运行命令的编程 Agent。
 
-```sh
-npx year-in-tokens
+```text
+请用这台电脑上的真实用量记录，帮我生成一张中文 AI 编程年度回顾卡片。
+确认 Node.js 版本至少为 22.13.0，然后在当前目录运行：
+
+npx --yes https://github.com/ukeSJTU/year-in-tokens/releases/download/v0.1.0/year-in-tokens-0.1.0.tgz --lang zh --no-open
+
+请直接展示生成的 PNG，并告诉我文件的完整路径。如果没有可用记录，
+请告诉我查的是哪一年，并询问要不要换一年。不要编造数据。
 ```
 
-程序会读取这台电脑上保留的使用记录，把 PNG 保存到当前目录，并在条件允许时自动打开。一月运行会回顾上一年，其他月份则统计今年到目前为止的用量。
+也可以自己在终端运行上面的命令。图片会保存在当前目录。一月默认回顾上一年，其他月份统计今年到目前为止的用量。
 
 ## 换个搭配
 
-```sh
-# 让小狐狸陪你熬夜，顺便签个名
-npx year-in-tokens --pet fox --scene midnight --name Sam
+在命令末尾加上这些选项，或直接告诉 Agent 你的偏好。
 
-# 只看 2026 年用 Codex 和 Claude Code 的日子
-npx year-in-tokens --year 2026 --agents codex,claude
-```
+| 想要的效果 | 追加参数 |
+| --- | --- |
+| 午夜的小狐狸，署名 Sam | `--pet fox --scene midnight --name Sam` |
+| 只看 2026 年的 Codex 和 Claude Code | `--year 2026 --agents codex,claude` |
 
-有 8 种宠物和 4 种场景可选，也可以交给程序来挑。运行 `npx year-in-tokens --help` 查看全部选项，包括语言 `--lang`、保存路径 `--output` 和关闭自动打开 `--no-open`。
+共 8 种宠物、4 种场景。加上 `--help` 查看全部选项。
 
 <details>
 <summary>支持的 17 种工具及其参数</summary>
